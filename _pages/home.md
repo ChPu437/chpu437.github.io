@@ -20,6 +20,16 @@ slug: home
 
 徽标中“SEU”字样为东南大学的英文缩写，而大礼堂为东南大学的标志性建筑。大礼堂的窗户化作“09J”字样，为基地的专业号；大礼堂下方有“2021”字样，代表着基地的建立时间。外围的装饰环形成一个光环，同从大礼堂下延伸出的道路构成“CS”字样，为“计算机科学”的英文缩写。徽标整体取同学们从东南大学计算机科学拔尖学生培养基地出发，走上计算机科学的探索之路，路上或有曲折，但前途一片光明之意。
 
+拔尖基地导师双选系统、培养方案链接：
+
+{::nomarkdown}
+<div class="student-links">
+  <a class="btn btn-primary btn-lg" href="http://223.3.84.79/cs-mentor-match/" aria-describedby="mentor-note">导师双选系统</a>
+  <a class="btn btn-primary btn-lg" href="https://cs.seu.edu.cn/49480/list.htm">人才培养方案</a>
+  <small id="mentor-note">（需校园内网登录）</small>
+</div>
+{:/nomarkdown}
+
 ### 东南大学
 
 东南大学坐落于六朝古都南京，是享誉海内外的著名高等学府。学校是国家教育部直属并与江苏省共建的全国重点大学，是国家“985工程”和“211工程”重点建设大学之一。2017年，东南大学入选世界一流大学建设A类高校名单。
