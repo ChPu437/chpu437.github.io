@@ -5,4 +5,6 @@ Gemfile.lock
 .jekyll-metadata
 .jekyll-cache
 /_wp*/
+.bundle/
+vendor/bundle/
 
