@@ -5,11 +5,12 @@
 #  link: 
 #  biography:
 
-- name: 可能是你！
-  id: placeholder
-  photo: placeholder.jpg
+- name: 司宇宸
+  id: siyuchen
+  photo: siyuchen.jpg
   grade: 2026级
-  brief_interest: 计算机科学
+  brief_interest: AI & 算法竞赛
   biography:
-
-
+    - "NOIP 2023 NOIP 2024 省一等奖"
+    - "NOI2025 铜牌"
+    - "2026年ICPC上海站 银牌"
