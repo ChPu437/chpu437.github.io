@@ -9,8 +9,47 @@
   id: siyuchen
   photo: siyuchen.jpg
   grade: 2026级
-  brief_interest: AI & 算法竞赛
+  brief_interest: AI、算法竞赛
   biography:
-    - "NOIP2023 NOIP2024 省级一等奖"
+    - "NOIP2023、NOIP2024 省级一等奖"
     - "NOI2025 铜牌"
-    - "2026年ICPC上海站 银奖"
+    - "ICPC2026上海站 银牌"
+
+- name: 王晨曦
+  id: wangchenxi
+  photo: wangchenxi.jpg
+  grade: 2026级
+  brief_interest: AI、算法设计
+  biography:
+    - "NOIP2023 省级一等奖"
+    - "NOI2024 银牌"
+    - "CCPC2026乐山站、厦门站 金牌"
+    - "ICPC2026武汉站 金牌"
+
+- name: 周雨洋
+  id: zhouyuyang
+  photo: zhouyuyang.jpg
+  grade: 2026级
+  brief_interest: AI、算法竞赛
+  biography:
+    - "NOIP2024 省级一等奖"
+    - "ICPC2026成都站、南昌站 银牌"
+
+- name: 杨梓尧
+  id: yangziyao
+  photo: yangziyao.jpg
+  grade: 2026级
+  brief_interest: 算法竞赛 、人工智能
+  biography:
+    - "NOI2025 银牌"
+    - "ICPC2026区域赛 银牌"
+
+- name: 汪子鹤
+  id: wangzihe
+  photo: wangzihe.jpg
+  grade: 2026级
+  brief_interest: AI、机器学习
+  biography:
+    - "NOIP2023 省级一等奖"
+    - "NOI2024 铜牌"
+    - "ICPC2026武汉站、沈阳站 银牌"
