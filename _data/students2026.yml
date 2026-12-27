@@ -13,7 +13,7 @@
   biography:
     - "NOIP2023、NOIP2024 省级一等奖"
     - "NOI2025 铜牌"
-    - "ICPC2026上海站 银牌"
+    - "ICPC2026上海站 银奖"
 
 - name: 王晨曦
   id: wangchenxi
@@ -23,8 +23,8 @@
   biography:
     - "NOIP2023 省级一等奖"
     - "NOI2024 银牌"
-    - "CCPC2026乐山站、厦门站 金牌"
-    - "ICPC2026武汉站 金牌"
+    - "CCPC2026乐山站、厦门站 金奖"
+    - "ICPC2026武汉站 金奖"
 
 - name: 周雨洋
   id: zhouyuyang
@@ -33,7 +33,7 @@
   brief_interest: AI、算法竞赛
   biography:
     - "NOIP2024 省级一等奖"
-    - "ICPC2026成都站、南昌站 银牌"
+    - "ICPC2026成都站、南昌站 银奖"
 
 - name: 杨梓尧
   id: yangziyao
@@ -42,7 +42,7 @@
   brief_interest: 算法竞赛 、人工智能
   biography:
     - "NOI2025 银牌"
-    - "ICPC2026区域赛 银牌"
+    - "ICPC2026区域赛 银奖"
 
 - name: 汪子鹤
   id: wangzihe
@@ -52,4 +52,4 @@
   biography:
     - "NOIP2023 省级一等奖"
     - "NOI2024 铜牌"
-    - "ICPC2026武汉站、沈阳站 银牌"
+    - "ICPC2026武汉站、沈阳站 银奖"
